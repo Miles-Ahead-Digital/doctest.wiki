@@ -5,13 +5,13 @@
 
 ## Architecture
 
-- [[Authentication Flow]]
-- [[Administration]]
+- [[Page-2]]
+- [[Page-3]]
 ...
 
 ## Infrastructure
 
-- [[Cron Jobs]]
+- [[Page-4]]
 - [[Deployment Procedure]]
 - [[Environment Variables]]
 ...
