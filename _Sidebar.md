@@ -2,7 +2,6 @@
 
 - [[Home]]
   - [[Getting Started]]
-  - [Getting Started]
 
 ## Architecture
 
@@ -12,12 +11,3 @@
 ## Infrastructure
 
 - [[Page-4]]
-- [[Deployment Procedure]]
-- [[Environment Variables]]
-...
-
-## Operations
-
-- [[Debugging]]
-- [[Testing]]
-...
