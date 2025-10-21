@@ -2,6 +2,7 @@
 
 - [[Home]]
   - [[Getting Started]]
+  - [Getting Started]
 
 ## Architecture
 
